@@ -31,6 +31,7 @@ permissions:
 
 jobs:
   build-apk:
+    if: ${{ github.ref == 'refs/heads/main' }}
     name: Build APK (${{ github.event.inputs.build_mode || 'debug' }})
     runs-on: ubuntu-22.04
     timeout-minutes: 60
@@ -127,7 +128,7 @@ jobs:
   publish-prerelease:
     name: Publish technical prerelease
     needs: build-apk
-    if: ${{ inputs.publish_prerelease }}
+    if: ${{ (inputs.publish_prerelease) && github.ref == 'refs/heads/main' }}
     runs-on: ubuntu-latest
     permissions:
       contents: write
