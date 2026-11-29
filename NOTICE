@@ -1,4 +1,3 @@
 neuro-gaming
-Copyright 2026 Mateusz Pomianek
 
-Apache-2.0 applies to original source code only. Third-party dependencies, images, recordings, calibration files, datasets and other external materials are excluded from this grant and retain their respective terms.
+The MIT license applies to original project software and associated documentation for which the owner has licensing rights. Third-party dependencies, SDKs, models, images, trademarks and other external assets retain their respective terms. Recordings, calibration data and datasets are not automatically covered by the software license; their applicable terms must be determined separately. No hardware safety or clinical validation is implied.
