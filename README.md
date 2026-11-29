@@ -289,4 +289,4 @@ in real-world use (movement, RF interference, or transient signal loss).
 
 ## License
 
-MIT
+Original project software and associated documentation are available under the [MIT License](LICENSE), where the project owner holds the relevant rights. Third-party dependencies and assets retain their respective terms. Recordings, calibration data and datasets are not automatically licensed by this software license. See [NOTICE](NOTICE).
