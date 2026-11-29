@@ -290,3 +290,7 @@ in real-world use (movement, RF interference, or transient signal loss).
 ## License
 
 MIT
+
+## Licencja
+
+Kod własny: [Apache-2.0](LICENSE). Dane, nagrania, obrazy, kalibracje i materiały zewnętrzne nie są objęte tym nadaniem licencji. Zob. [NOTICE](NOTICE).
